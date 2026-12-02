@@ -19,3 +19,5 @@ dependencies:
   waveshare/esp32_p4_wifi6_touch_lcd_7b: '*'
   espressif/usb_host_msc: '*'
   joltwallet/littlefs: '*'
+  espressif/esp_wifi_remote: '*'
+  espressif/esp_hosted: '*'

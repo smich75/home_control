@@ -3,20 +3,23 @@
 
 #include <cstdint>
 
+enum MESSAGE_ID   {WIFI_MSG_ID=0, GUI_MSG_ID};
+
 typedef struct {
-    int32_t wifi_status;
+    uint32_t status;
 } wifi_message;
 
 typedef struct {
-    int32_t gui_status;
+    uint32_t status;
 } gui_message;
 
 typedef struct {
-    int32_t type;
-    typedef union {
+    uint32_t id;
+    uint32_t type;
+    union {
         wifi_message wifi_msg;
         gui_message gui_msg;
-    } msg;    
+    };    
 } message;
 
 #endif
